@@ -34,6 +34,7 @@ Time and space complexity are noted in the code where it helps.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 ## String
 |  |
@@ -43,4 +44,8 @@ Time and space complexity are noted in the code where it helps.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
