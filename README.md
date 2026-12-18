@@ -19,7 +19,7 @@ Greedy algorithms,
 Languages
 
 
-**Mostly written in: Python & TypeScript**
+**Mostly written in: Python & will eventually include TypeScript**
 
 How I Use This Repo
 Solve the problem on LeetCode.
