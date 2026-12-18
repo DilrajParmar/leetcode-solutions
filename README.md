@@ -48,4 +48,8 @@ Time and space complexity are noted in the code where it helps.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
