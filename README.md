@@ -10,8 +10,6 @@ Topics Practiced:
 
 Arrays and strings
 
-Hash maps and sets
-
 Two pointers and sliding window
 
 Stacks and queues
@@ -29,6 +27,7 @@ Dynamic programming
 Greedy algorithms
 
 Languages
+
 
 Mostly written in: Python & TypeScript
 
