@@ -1,35 +1,25 @@
 # leetcode-solutions
-LeetCode Solutions
+**LeetCode Solutions**
 
 My solutions to LeetCode problems, kept here to track progress and practice data structures and algorithms.
 
 
 Solutions are pushed automatically when a submission is accepted on LeetCode.
 
-Topics Practiced:
-
-Arrays and strings
-
-Two pointers and sliding window
-
-Stacks and queues
-
-Linked lists
-
-Trees and graphs
-
-Binary search
-
-Recursion and backtracking
-
-Dynamic programming
-
-Greedy algorithms
-
+**Topics Practiced include but are not limited to**:
+Arrays and strings,
+Two pointers and sliding window,
+Stacks and queues,
+Linked lists,
+Trees and graphs,
+Binary search,
+Recursion and backtracking,
+Dynamic programming,
+Greedy algorithms,
 Languages
 
 
-Mostly written in: Python & TypeScript
+**Mostly written in: Python & TypeScript**
 
 How I Use This Repo
 Solve the problem on LeetCode.
