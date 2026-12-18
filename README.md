@@ -28,3 +28,19 @@ Revisit problems I got wrong or solved slowly and aim for a cleaner or faster ap
 Notes:
 Solutions reflect my own approach at the time and may not be optimal.
 Time and space complexity are noted in the code where it helps.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+<!---LeetCode Topics End-->
