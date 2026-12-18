@@ -7,16 +7,27 @@ My solutions to LeetCode problems, kept here to track progress and practice data
 Solutions are pushed automatically when a submission is accepted on LeetCode.
 
 Topics Practiced:
+
 Arrays and strings
+
 Hash maps and sets
+
 Two pointers and sliding window
+
 Stacks and queues
+
 Linked lists
+
 Trees and graphs
+
 Binary search
+
 Recursion and backtracking
+
 Dynamic programming
+
 Greedy algorithms
+
 Languages
 
 Mostly written in: Python & TypeScript
