@@ -49,6 +49,7 @@ Time and space complexity are noted in the code where it helps.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0035-search-insert-position) |
 ## Math
 |  |
 | ------- |
@@ -73,4 +74,8 @@ Time and space complexity are noted in the code where it helps.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
