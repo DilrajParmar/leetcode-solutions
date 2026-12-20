@@ -5,14 +5,13 @@ class Solution(object):
         :type target: int
         :rtype: int
         """
-        if target in nums:
-            return nums.index(target)
-        elif target>max(nums):
-            return len(nums)
-        elif target<min(nums):
-            return 0
-        else:
-            for i in range(len(nums)):
-                if nums[i]<target and nums[i+1]>target:
-                    return i+1
+        left=0
+        right=len(nums)
+        while left<right:
+            mid=(left+right)//2
+            if nums[mid]<target:
+                left=mid+1
+            else:
+                right=mid
+        return left
                 
