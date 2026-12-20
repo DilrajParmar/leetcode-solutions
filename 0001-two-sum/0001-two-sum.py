@@ -3,10 +3,12 @@ class Solution(object):
         solution=[]
         for i in range(len(nums)):
             second_number=target-nums[i]
-            if second_number in nums:
+            try:
                 index_second_num=nums.index(second_number)
                 if i!=index_second_num:
                     solution.append(i)
                     solution.append(index_second_num)
                     return solution
+            except ValueError:
+                continue
             
