@@ -51,6 +51,7 @@ Time and space complexity are noted in the code where it helps.
 | [0001-two-sum](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0001-two-sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0053-maximum-subarray) |
 ## Math
 |  |
 | ------- |
@@ -80,4 +81,12 @@ Time and space complexity are noted in the code where it helps.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0035-search-insert-position) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/DilrajParmar/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
